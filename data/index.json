@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-10-16T23:43:35+08:00",
+  "updatedAt": "2026-10-20T23:58:50+08:00",
   "dates": [
+    {
+      "date": "2026-10-20",
+      "count": 36,
+      "netTotal": -370136686.01,
+      "gutongBuyCount": 15,
+      "gutongNet": -221058048.08,
+      "youziBuyCount": 11,
+      "youziNet": 19948890.36
+    },
     {
       "date": "2026-10-16",
       "count": 39,
